@@ -23,6 +23,7 @@ I am a first-year PhD candidate at the HKUST NLP Group, Hong Kong University of 
   - HKUST NLP Group; PhD supervisor: Professor Junxian He
 - **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020 – 2024
   - Graduated in June 2024
+  - Advised during undergraduate studies by Professor Junxian He
 - **Honors:** Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
 
 ## Research Experience
@@ -43,7 +44,7 @@ I am a first-year PhD candidate at the HKUST NLP Group, Hong Kong University of 
 
 ## Publications
 
-\* *Junteng Liu is the first author of the papers marked as first-authored.*
+Papers are listed newest first, with my name highlighted in each author list.
 
 1. **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. ["SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond"]({{ base_path }}/publication/synlogic/). *arXiv*, 2025. **First author.** GitHub code repository available.
 
