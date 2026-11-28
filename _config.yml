@@ -15,7 +15,6 @@ name                     : &name "Junteng Liu"
 description              : &description "Junteng Liu's academic portfolio"
 url                      : https://spaldingpitzenur80514.github.io # The base hostname & protocol for your site
 baseurl                  : "/LJT-Homepage" # the subpath of your site
-epository                : "unused"
 repository               : "spaldingpitzenur80514/LJT-Homepage"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
@@ -29,7 +28,6 @@ author:
   bio              : "First-year PhD candidate at HKUST NLP Group"
   location         :
   employer         : "HKUST NLP Group"
-  uri              :
   email            : "jliugi@connect.ust.hk"
 
   # Academic websites
@@ -210,7 +208,7 @@ kramdown:
   enable_coderay: false
 
 
-# These settings control the types of collections used by the template
+# These settings control the types of collections used by the site
 collections:
   publications:
     output: true
