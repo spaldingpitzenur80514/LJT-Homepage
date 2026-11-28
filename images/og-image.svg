@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Junteng Liu — HKUST NLP Group">
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <rect x="70" y="70" width="12" height="240" fill="#3366cc"/>
+  <text x="116" y="166" font-family="Georgia, 'Times New Roman', serif" font-size="88" fill="#333333">Junteng Liu</text>
+  <text x="120" y="252" font-family="Helvetica, Arial, sans-serif" font-size="38" fill="#6e6e6e">HKUST NLP Group</text>
+  <line x1="70" y1="362" x2="1130" y2="362" stroke="#e6e6e6" stroke-width="2"/>
+  <text x="70" y="450" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#3366cc">Natural Language Processing &#183; Machine Learning</text>
+  <text x="70" y="548" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#6e6e6e">jliugi@connect.ust.hk</text>
+</svg>
