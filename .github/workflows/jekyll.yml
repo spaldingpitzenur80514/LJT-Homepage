@@ -71,6 +71,15 @@ jobs:
           grep -q "Junteng Liu" _site/index.html
           grep -q "SynLogic" _site/index.html
           grep -q "C-Eval" _site/index.html
+          grep -q "Zhiyuan Honor Scholarship" _site/index.html
+          grep -q "jliugi@connect.ust.hk" _site/index.html
+          test "$(grep -o 'href="/LJT-Homepage/publication/[^"]*"' _site/publications/index.html | sort -u | wc -l)" -eq 6
+          test "$(grep -o 'href="/LJT-Homepage/publication/[^"]*"' _site/index.html | sort -u | wc -l)" -eq 6
+          grep -q "Vision4Chart" _site/cv/index.html
+          echo "Publication links on the publications page:"
+          grep -o 'href="/LJT-Homepage/publication/[^"]*"' _site/publications/index.html | sort -u
+          echo "Publication links on the about page:"
+          grep -o 'href="/LJT-Homepage/publication/[^"]*"' _site/index.html | sort -u
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v5.0.0
 

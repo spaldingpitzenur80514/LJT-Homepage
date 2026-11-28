@@ -12,4 +12,6 @@ Personal academic homepage built from the [Academic Pages](https://github.com/ac
 
 Site identity and author/contact details are configured in `_config.yml`; header links are configured in `_data/navigation.yml`.
 
-The repository is deployed to GitHub Pages with the `.github/workflows/jekyll.yml` workflow.
+## Publishing
+
+`.github/workflows/jekyll.yml` builds the site with Jekyll, checks the generated about/publications/CV pages, and uploads the GitHub Pages artifact. When GitHub Pages is enabled for this repository (repository **Settings → Pages → Build and deployment → GitHub Actions**), the same workflow deploys the artifact automatically.
