@@ -15,6 +15,7 @@ Education
   * HKUST NLP Group; PhD supervisor: Professor Junxian He
 * B.Eng., Shanghai Jiao Tong University (SJTU), 2020 – 2024
   * Graduated in June 2024
+  * Advised during undergraduate studies by Professor Junxian He
 
 Research Experience
 ======
